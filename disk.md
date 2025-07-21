@@ -1,3 +1,37 @@
+[root@tycmimgit02 ~]# fdisk -l
+Disk /dev/sda: 80 GiB, 85899345920 bytes, 167772160 sectors
+Units: sectors of 1 * 512 = 512 bytes
+Sector size (logical/physical): 512 bytes / 512 bytes
+I/O size (minimum/optimal): 512 bytes / 512 bytes
+Disklabel type: gpt
+Disk identifier: 310B8C69-F655-4736-9EEF-CA549EDFCFE4
+
+Device       Start       End   Sectors  Size Type
+/dev/sda1     2048   1230847   1228800  600M EFI System
+/dev/sda2  1230848   3327999   2097152    1G Linux filesystem
+/dev/sda3  3328000 167770111 164442112 78.4G Linux LVM
+
+Disk /dev/mapper/rhel-root: 47.4 GiB, 50872713216 bytes, 99360768 sectors
+Units: sectors of 1 * 512 = 512 bytes
+Sector size (logical/physical): 512 bytes / 512 bytes
+I/O size (minimum/optimal): 512 bytes / 512 bytes
+
+
+Disk /dev/mapper/rhel-swap: 7.9 GiB, 8480882688 bytes, 16564224 sectors
+Units: sectors of 1 * 512 = 512 bytes
+Sector size (logical/physical): 512 bytes / 512 bytes
+I/O size (minimum/optimal): 512 bytes / 512 bytes
+
+
+Disk /dev/mapper/rhel-home: 23.1 GiB, 24838668288 bytes, 48513024 sectors
+Units: sectors of 1 * 512 = 512 bytes
+Sector size (logical/physical): 512 bytes / 512 bytes
+I/O size (minimum/optimal): 512 bytes / 512 bytes
+
+
+
+
+
 [root@tycmimgit02 ~]# df -h
 Filesystem                               Size  Used Avail Use% Mounted on
 devtmpfs                                 3.8G     0  3.8G   0% /dev
