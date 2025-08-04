@@ -28,9 +28,100 @@ Units: sectors of 1 * 512 = 512 bytes
 Sector size (logical/physical): 512 bytes / 512 bytes
 I/O size (minimum/optimal): 512 bytes / 512 bytes
 
+-----------------------------------------------------------------------------------------------
+
+[root@tycmimgit02 ~]# pvdisplay
+  --- Physical volume ---
+  PV Name               /dev/sda3
+  VG Name               rhel
+  PV Size               78.41 GiB / not usable 2.00 MiB
+  Allocatable           yes (but full)
+  PE Size               4.00 MiB
+  Total PE              20073
+  Free PE               0
+  Allocated PE          20073
+  PV UUID               kv5RQn-1Bit-Mygh-iXMf-X3L9-Hs17-7OJ9ST
 
 
+-----------------------------------------------------------------------------------------------
 
+[root@tycmimgit02 ~]# vgdisplay
+  --- Volume group ---
+  VG Name               rhel
+  System ID
+  Format                lvm2
+  Metadata Areas        1
+  Metadata Sequence No  4
+  VG Access             read/write
+  VG Status             resizable
+  MAX LV                0
+  Cur LV                3
+  Open LV               3
+  Max PV                0
+  Cur PV                1
+  Act PV                1
+  VG Size               78.41 GiB
+  PE Size               4.00 MiB
+  Total PE              20073
+  Alloc PE / Size       20073 / 78.41 GiB
+  Free  PE / Size       0 / 0
+  VG UUID               wK7iQV-3fGS-P5Nu-fBjB-Vap4-gk8D-1NG25W
+
+-----------------------------------------------------------------------------------------------
+
+[root@tycmimgit02 ~]# lvdisplay
+  --- Logical volume ---
+  LV Path                /dev/rhel/swap
+  LV Name                swap
+  VG Name                rhel
+  LV UUID                1hi6K6-01Oe-Namn-ovfu-I4rJ-4QBg-BK900t
+  LV Write Access        read/write
+  LV Creation host, time localhost, 2022-04-20 09:37:33 +0800
+  LV Status              available
+  # open                 2
+  LV Size                <7.90 GiB
+  Current LE             2022
+  Segments               1
+  Allocation             inherit
+  Read ahead sectors     auto
+  - currently set to     8192
+  Block device           253:1
+
+  --- Logical volume ---
+  LV Path                /dev/rhel/home
+  LV Name                home
+  VG Name                rhel
+  LV UUID                YYJZ3N-fbfA-3Rcf-6A8E-iwg2-pA2q-qGaEke
+  LV Write Access        read/write
+  LV Creation host, time localhost, 2022-04-20 09:37:34 +0800
+  LV Status              available
+  # open                 1
+  LV Size                23.13 GiB
+  Current LE             5922
+  Segments               1
+  Allocation             inherit
+  Read ahead sectors     auto
+  - currently set to     8192
+  Block device           253:2
+
+  --- Logical volume ---
+  LV Path                /dev/rhel/root
+  LV Name                root
+  VG Name                rhel
+  LV UUID                uapmZ2-EIDu-fWOH-LCAu-zDfW-rBLe-JjQjZA
+  LV Write Access        read/write
+  LV Creation host, time localhost, 2022-04-20 09:37:34 +0800
+  LV Status              available
+  # open                 1
+  LV Size                <47.38 GiB
+  Current LE             12129
+  Segments               1
+  Allocation             inherit
+  Read ahead sectors     auto
+  - currently set to     8192
+  Block device           253:0
+
+-----------------------------------------------------------------------------------------------
 
 [root@tycmimgit02 ~]# df -h
 Filesystem                               Size  Used Avail Use% Mounted on
